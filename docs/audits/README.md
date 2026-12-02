@@ -75,3 +75,5 @@ validation `42561580682` passed. Publication run `42561784890` succeeded; downlo
 archive checksum and packaged/manifest versions were verified.
 
 Current compatibility correction: [ADR-0005](../adr/0005-native-version-compatibility.md). Offline checks and operator acceptance remain distinct.
+
+System contract adoption is tracked separately in [ADR-0006](../adr/0006-system-contract-adoption.md). Existing rules audits and deferrals retain their scope.

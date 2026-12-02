@@ -356,3 +356,13 @@ coverage.
 Current native minimum: **6.0.0**, with no upper admission bound. See
 [ADR-0005](adr/0005-native-version-compatibility.md). Settings/defaults and the two reviewed content decisions admit native versions >=6.0.0. Foundry 14, exact content identities, source equivalence, permissions and request retirement remain required.
 Dated native verification does not claim parity with every future release.
+
+## Current system contract adoption
+
+[ADR-0006](adr/0006-system-contract-adoption.md) supersedes older compatibility/identity guidance:
+Core >=0.24.0, module API >=1.8.0, UI API >=3.2.0, roll API >=1.0.0.
+These are coordinated unreleased requirements; the module release version is unchanged.
+Native matching comes from info.json foundry.systems, not a directory or alias guess.
+Core owns provider availability, optional selections, exclusions and refresh.
+Existing caller reads and context invalidation consume that scope; no new cache,
+transport, settings owner or browser runtime is introduced.

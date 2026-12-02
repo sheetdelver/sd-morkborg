@@ -4,6 +4,10 @@ Historical entries are reconstructed from [published releases](https://github.co
 
 ## Unreleased
 
+- Adopt native system prerequisites
+- Core 0.19.3 → 0.24.0; module API 1.5.0 → 1.8.0
+- Stage linked combat dice
+
 ## 1.0.4
 
 - Remove native version ceilings
@@ -15,7 +19,6 @@ Historical entries are reconstructed from [published releases](https://github.co
 ## 1.0.2
 - Improve mobile name wrapping
 - Reuse merge validation checks
-
 
 ## 1.0.1
 - Clarify release workflow titles

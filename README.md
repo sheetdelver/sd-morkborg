@@ -12,7 +12,7 @@ Character sheets and tools for playing Mörk Borg with SheetDelver.
 - SCVM Factory character generation.
 - Mobile-friendly navigation and Combat HUD initiative rolling.
 
-Requires **SheetDelver Core 0.19.3 or later**. The current module targets native
+Requires **SheetDelver Core 0.24.0 or later**. The current module targets native
 **Mörk Borg 6.0.x on Foundry v14**, following upstream system support. Foundry v13 /
 native Mörk Borg 5.1.2 is outside the supported scope.
 
@@ -25,3 +25,5 @@ Mörk Borg is copyright Ockult Örtmästare Games and Stockholm Kartell. This pr
 
 Native system minimum: **6.0.0**. Newer versions are admitted subject to data
 validation; tested baselines are recorded in the module documentation.
+
+The unreleased system-contract update targets Core 0.24.0; see [adoption notes](docs/adr/0006-system-contract-adoption.md) for compatibility and publication order.
