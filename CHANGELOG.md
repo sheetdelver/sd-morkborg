@@ -4,6 +4,8 @@ Historical entries are reconstructed from [published releases](https://github.co
 
 ## Unreleased
 
+## 1.1.0
+
 - Adopt native system prerequisites
 - Core 0.19.3 → 0.24.0; module API 1.5.0 → 1.8.0
 - Stage linked combat dice
