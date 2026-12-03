@@ -1,17 +1,19 @@
 # Mörk Borg audit index
 
-## Current status — November 8, 2026
+## Current status — December 3, 2026
 
-[Mörk Borg 1.0.3](https://github.com/sheetdelver/sd-morkborg/releases/tag/v1.0.3)
-is published; Core minimum remains 0.19.3. Native alignment under
-[ADR-0001](../adr/0001-native-data-and-behavior-alignment.md) and the selected
-phone/tablet corrections under ADR-0003/0004 are complete and user accepted.
+[Mörk Borg 1.1.0](https://github.com/sheetdelver/sd-morkborg/releases/tag/v1.1.0)
+is published with Core >=0.24.0/module API >=1.8 requirements, explicit native
+prerequisites and linked combat-dice staging. [ADR-0006](../adr/0006-system-contract-adoption.md)
+records the checks, operator evidence and publication. The selected linked-stage
+portion of the older MB-UI13 follow-up is delivered; an additional inter-stage
+pause remains deferred.
 
-The [presentation repairs](2026-10-20-presentation-regressions.md) were accepted
-October20. [ADR-0002](../adr/0002-preserve-module-presentation.md) retains only
-the external Core dice-sequencing follow-up MB-UI13; this review has no evidence
-to close that follow-up. It is not an unshipped module presentation repair.
-Future Git/release operations require separate authorization.
+Native alignment under [ADR-0001](../adr/0001-native-data-and-behavior-alignment.md),
+the [presentation repairs](2026-10-20-presentation-regressions.md), and selected
+phone/tablet corrections under ADR-0003/0004 retain their prior scoped acceptance.
+No historical checklist is reopened by this release. Future Git/release operations
+require their own authorization.
 
 ## Completed evidence
 

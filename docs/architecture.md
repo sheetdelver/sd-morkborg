@@ -361,7 +361,7 @@ Dated native verification does not claim parity with every future release.
 
 [ADR-0006](adr/0006-system-contract-adoption.md) supersedes older compatibility/identity guidance:
 Core >=0.24.0, module API >=1.8.0, UI API >=3.2.0, roll API >=1.0.0.
-Core 0.24.0 is published; the module adoption remains unreleased and its version is unchanged.
+This adoption shipped in module 1.1.0 against published Core 0.24.0.
 Native matching comes from info.json foundry.systems, not a directory or alias guess.
 Core owns provider availability, optional selections, exclusions and refresh.
 Existing caller reads and context invalidation consume that scope; no new cache,

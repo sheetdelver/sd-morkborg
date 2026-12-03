@@ -1,6 +1,6 @@
 # ADR-0006: System contract adoption
 
-**Status:** Implemented — local verification complete; coordinated publication and operator review pending
+**Status:** Completed — published in Mörk Borg 1.1.0 against Core 0.24.0
 **Date:** 2026-12-02
 
 ## Decision
@@ -68,3 +68,16 @@ all browser/native checks or claim new gameplay coverage.
 Current architecture and agent guidance now agree with the manifest/workflow
 requirements instead of describing the former host floor. Historical evidence
 remains dated. No configuration, native document or running service was changed.
+
+## Publication — December 3, 2026
+
+[PR16](https://github.com/sheetdelver/sd-morkborg/pull/16) passed Node22 validation
+and was squash-merged; its feature branch was removed. Module
+[1.1.0](https://github.com/sheetdelver/sd-morkborg/releases/tag/v1.1.0) was published
+at c9ab8c5 after exact-tag validation. The release contains the archive, SHA-256
+checksum, catalog manifest and release history. Core 0.24.0 was published first.
+
+The operator had confirmed the selected linked-dice review during coordinated
+Core acceptance. Publication adds automated release evidence, not a new native
+combat run or proof of system-wide parity. Additional inter-stage pause and the
+other explicitly deferred mechanics remain outside this completed adoption.
