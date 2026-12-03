@@ -25,11 +25,11 @@ raise the existing UI floor. No unsupported death interpretation is added.
 Core minimum **0.19.3 → 0.24.0**; module API minimum **1.5.0 → 1.8.0**;
 UI API minimum **3.2.0 → 3.2.0**; roll API remains 1.0.0.
 Core's SDK baseline changes 3.8→3.9; this module does not own an SDK version.
-The application/system release version is unchanged. The Core floor and CI pins
-are a coordinated release prerequisite, not a claim that 0.24.0 is published.
-Publish Core 0.24.0 before these adopting system releases. Until then, CI's0.24.0
-tag is intentionally unavailable; local candidate checks must distinguish an
-isolated future-version fixture from the real Core 0.23.0 package metadata.
+The application/system release version is unchanged. Supporting
+[Core 0.24.0](https://github.com/sheetdelver/sheetdelver/releases/tag/v0.24.0)
+was published on December 3, 2026; CI's pinned tag now exists. The earlier candidate
+verification below remains historical evidence, distinct from validation against
+the published toolchain. Module publication and unrelated rules work remain separate.
 Older hosts must reject the new required module contract, not ignore prerequisites.
 Publication, pushes, tags and stable release numbers require separate approval.
 
@@ -55,3 +55,16 @@ to AGENTS. Local Markdown links and whitespace checks pass. Core public SDK/API,
 UI, manifest and authoring guides already describe these contracts; this adoption
 does not introduce further host exports. No remote CI, installed archive or live
 Admin acceptance is claimed. Publication remains a separate authorized step.
+
+## December 3 — released-host reconciliation
+
+Core v0.24.0 is published. Against that exact tagged source, isolated module
+contract checks (including typing and entry bundles), linked combat-action parity and presentation regressions,
+and distributable archive packaging pass. Module release versions remain unchanged;
+these verification archives are not published releases. Earlier full-suite and
+operator evidence retains its recorded scope. This checkpoint does not repeat
+all browser/native checks or claim new gameplay coverage.
+
+Current architecture and agent guidance now agree with the manifest/workflow
+requirements instead of describing the former host floor. Historical evidence
+remains dated. No configuration, native document or running service was changed.

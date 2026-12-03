@@ -183,6 +183,6 @@ parity merely because a version passes admission.
 
 [ADR-0006](docs/adr/0006-system-contract-adoption.md) owns this coordinated adoption. Minimum Core
 0.19.3 → 0.24.0; module API 1.5.0 → 1.8.0; UI API 3.2.0 → 3.2.0;
-roll API 1.0 unchanged. CI/release toolchains target Core 0.24.0, pending publication.
+roll API 1.0 unchanged. CI/release toolchains target published Core 0.24.0.
 Do not lower requirements to run on an older host or pre-bump module versions.
 Core must publish first. Preserve historical decisions and unrelated module work.

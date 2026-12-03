@@ -19,10 +19,10 @@ combinations. Each accepted generation changes the palette and reverses all nine
 card/panel/save tilts (a random 1–2 degrees on the opposite side). Cosmetic state is independent of
 candidate data and stays stable through selection, confirmation and recovery.
 
-`info.json` is the compatibility authority. The module requires Core 0.19.3,
-module API 1.5 and UI API 3.2; roll API remains 1.0. World snapshots/settings and
-context lifecycle signals justify the newer API floors; no relation/migration
-catalog is used, so module API 1.6 is not required merely because Core offers it.
+`info.json` is the compatibility authority. The module requires Core 0.24.0,
+module API 1.8 and UI API 3.2; roll API remains 1.0. Explicit native prerequisites
+and linked dice adoption are recorded in ADR-0006; no relation/migration catalog
+is introduced by this adoption.
 
 The completed [native alignment audit](audits/completed/2026-10-18-native-alignment.md) and
 [ADR-0001](adr/0001-native-data-and-behavior-alignment.md) record the accepted
@@ -361,7 +361,7 @@ Dated native verification does not claim parity with every future release.
 
 [ADR-0006](adr/0006-system-contract-adoption.md) supersedes older compatibility/identity guidance:
 Core >=0.24.0, module API >=1.8.0, UI API >=3.2.0, roll API >=1.0.0.
-These are coordinated unreleased requirements; the module release version is unchanged.
+Core 0.24.0 is published; the module adoption remains unreleased and its version is unchanged.
 Native matching comes from info.json foundry.systems, not a directory or alias guess.
 Core owns provider availability, optional selections, exclusions and refresh.
 Existing caller reads and context invalidation consume that scope; no new cache,
