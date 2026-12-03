@@ -193,5 +193,12 @@ export async function executeAction(client: any, actor: any, plan: any, options:
         if (plan.type === 'feat-roll') { results.featName = plan.itemName; results.featLabel = plan.label; }
         if (plan.type === 'initiative' && plan.subType === 'party') results.outcomes.push(r.total <= 3 ? 'NPCS GO FIRST' : 'PCS GO FIRST');
     } else throw new SdkError('validation', 'Unsupported action');
-    return client.sendMessage({ content: card(actor, results), speaker, ...(results.tableResults ? { flags: { morkborg: { tables: results.tableResults } } } : {}), ...(recorded.length ? { rolls: recorded } : {}) }, { rollMode: options.rollMode ?? 'publicroll', speaker });
+    const flags = {
+        ...(results.tableResults ? { morkborg: { tables: results.tableResults } } : {}),
+        // Only this action's intentionally ordered combat results are linked.
+        // Execution, spending and recorded faces never wait for presentation.
+        ...(['attack', 'defend'].includes(plan.type) && recorded.length > 1
+            ? { sheetDelver: { diceSequence: 'linked' } } : {}),
+    };
+    return client.sendMessage({ content: card(actor, results), speaker, flags, ...(recorded.length ? { rolls: recorded } : {}) }, { rollMode: options.rollMode ?? 'publicroll', speaker });
 }

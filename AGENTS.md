@@ -7,10 +7,11 @@ Do not adopt Shadowdark's audit or the Core handoff as this module's work queue.
 [Module ADR-0001](docs/adr/0001-native-data-and-behavior-alignment.md) is closed
 for its agreed scope; the [audit index](docs/audits/README.md) links completed
 evidence and separately scoped follow-ups. Accepted presentation repairs and
-the unresolved external dice-timing follow-up are recorded in
+the original external dice-timing follow-up are recorded in
 [ADR-0002](docs/adr/0002-preserve-module-presentation.md), with the
 [whole-UI audit](docs/audits/2026-10-20-presentation-regressions.md).
-Do not reopen historical checklists by inference. Release publication still needs
+ADR-0006 adopts Core linked dice staging; an additional inter-stage pause remains
+deferred. Do not reopen historical checklists by inference. Release publication still needs
 its own authority. For new work, follow the current task and record verified
 progress/checkpoints in its owning plan. Core findings MB-C01–04 were resolved
 within ADR-0001; they are not a separate queue.
@@ -177,3 +178,11 @@ admission instructions. Use native >=6.0.0; record tested versions separately.
 Preserve schema, source, authorization and Foundry-generation checks. Core/SDK
 contract ranges and release versions are unchanged. Do not claim future-version
 parity merely because a version passes admission.
+
+## System contract adoption — December 2, 2026
+
+[ADR-0006](docs/adr/0006-system-contract-adoption.md) owns this coordinated adoption. Minimum Core
+0.19.3 → 0.24.0; module API 1.5.0 → 1.8.0; UI API 3.2.0 → 3.2.0;
+roll API 1.0 unchanged. CI/release toolchains target published Core 0.24.0.
+Do not lower requirements to run on an older host or pre-bump module versions.
+Core must publish first. Preserve historical decisions and unrelated module work.
